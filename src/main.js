@@ -19,7 +19,7 @@ form.addEventListener('submit', e => {
 
   const searchText = new FormData(e.currentTarget).get('search-text');
 
-  if (searchText.trim() !== 0) {
+  if (searchText.trim().length !== 0) {
     getImagesByQuery(searchText.trim())
       .then(data => {
         if (data.hits.length === 0) {
