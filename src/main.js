@@ -51,5 +51,7 @@ form.addEventListener('submit', e => {
         });
       })
       .finally(() => hideLoader());
+  } else {
+    hideLoader();
   }
 });
